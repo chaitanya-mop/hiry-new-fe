@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Limit flat style to legacy blocks only */
+.legacy-flat * {
+  border-radius: 0 !important;
+}
+
+/* Custom styles for Smart Push */
+.map-container {
+  @apply bg-white border border-gray-200 p-6;
+}
+
+.state-selected {
+  fill: #ed0055 !important;
+}
+
+.state-hover {
+  fill: #f87171 !important;
+}
+
+.chip {
+  @apply inline-flex items-center px-3 py-1 bg-gray-100 text-gray-700 text-sm font-medium;
+}
+
+.chip-removable {
+  @apply chip cursor-pointer hover:bg-gray-200 transition-colors;
+}
+
+.filter-section {
+  @apply bg-white border border-gray-200 p-4;
+}
+
+.recruiter-count {
+  @apply text-2xl font-bold text-primary-600;
+}
+
+.activity-row {
+  @apply p-4 border-b border-gray-100 hover:bg-gray-50 transition-colors;
+}
+
+.stats-grid {
+  @apply grid grid-cols-2 md:grid-cols-4 gap-4;
+}
+
+.stat-card {
+  @apply bg-white border border-gray-200 p-6 text-center;
+}
+
+.template-editor {
+  @apply w-full p-4 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-500;
+}
+
+.channel-toggle {
+  @apply flex items-center justify-between p-4 border border-gray-200 hover:bg-gray-50 transition-colors;
+}
+
+.throttle-input {
+  @apply w-full px-3 py-2 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary-500;
+}
